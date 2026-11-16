@@ -1,4 +1,7 @@
-## Hi there 👋
+## suwakomoreya
+readme.md
+learning ml 
+win11 monterey arch
 
 <!--
 **suwakomoreya/suwakomoreya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
